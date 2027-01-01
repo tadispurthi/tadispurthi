@@ -27,9 +27,17 @@ I am interested in Artificial Intelligence, Machine Learning, Data Science, and 
 ### Grade Boundary Optimizer
 A collaborative project focused on equitable grade boundary optimization using statistical methods, clustering algorithms, and rank preservation techniques.
 
+**Key Contributions:**
+- Designed and implemented five cutoff optimization approaches: Gaussian KDE, Fisher–Jenks, Widest-Gap, Kruskal MST, and Hybrid.
+- Evaluated algorithm performance, computational efficiency, and grade distributions.
+- Contributed to framework development, testing, and integration.
+
+**Technologies:** Python, NumPy, Pandas, Matplotlib, Dynamic Programming, Statistical Analysis.
+
 [View Project](https://github.com/lakshanmuruganandam/grade-boundary-optimizer)
 
 [Live Website](https://gob26.vercel.app/)
 
 ## Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/lochana-durga-spurthi-tadi)
 - [GitHub](https://github.com/tadispurthi)
